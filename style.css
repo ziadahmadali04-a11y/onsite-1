@@ -1,0 +1,195 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: 'Poppins', sans-serif;
+ }
+
+ /* Header Section */
+ .hero {
+     background: url(p1.png) center/cover no-repeat;
+     height: 100vh;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     text-align: center;
+     color: white;
+     position: relative;
+ }
+
+ .hero::after {
+     content: "";
+     position: absolute;
+     top: 0;
+     left: 0;
+     width: 100%;
+     height: 100%;
+     background: rgba(0, 0, 50, 0.5);
+ }
+
+ .overlay {
+     position: relative;
+     z-index: 1;
+ }
+
+ .hero h1 {
+     font-size: 60px;
+     letter-spacing: 2px;
+ }
+
+ .hero p {
+     margin-top: 15px;
+     font-size: 18px;
+ }
+
+ .hero button {
+     margin-top: 25px;
+     padding: 10px 25px;
+     background: transparent;
+     color: rgb(253, 158, 158);
+     border: 2px solid rgb(43, 35, 35);
+     cursor: pointer;
+     font-size: 16px;
+ }
+
+ .hero button:hover {
+     background: white;
+     color: #333;
+ }
+
+ /* Features Section */
+ .features {
+     text-align: center;
+     padding: 80px 20px;
+ }
+
+ .features h2 {
+     font-size: 28px;
+     margin-bottom: 15px;
+ }
+
+ .features p {
+     color: #777;
+     margin-bottom: 40px;
+     max-width: 700px;
+     margin-left: auto;
+     margin-right: auto;
+     line-height: 1.6;
+ }
+
+ .icons {
+     display: flex;
+     justify-content: center;
+     gap: 60px;
+     flex-wrap: wrap;
+ }
+
+ .icon-box {
+     text-align: center;
+     width: 250px;
+ }
+
+ .icon-box img {
+     width: 70px;
+     margin-bottom: 15px;
+ }
+
+ .icon-box h3 {
+     margin-bottom: 10px;
+ }
+
+ /* Gallery Section */
+ .gallery {
+     text-align: center;
+     padding: 80px 20px;
+     background: #f9f9f9;
+ }
+
+ .gallery h2 {
+     font-size: 26px;
+     margin-bottom: 10px;
+ }
+
+ .gallery-grid {
+     margin-top: 40px;
+     display: grid;
+     grid-template-columns: repeat(3, 1fr);
+     gap: 15px;
+ }
+
+ .gallery-grid img {
+     width: 100%;
+     height: 230px;
+     object-fit: cover;
+     border-radius: 5px;
+     transition: 0.3s;
+ }
+
+ .gallery-grid img:hover {
+     transform: scale(1.05);
+ }
+
+ /* Contact Section */
+ .contact {
+     background: url('contactbg.png.png') center/cover no-repeat;
+     padding: 100px 20px;
+     color: rgb(22, 2, 2);
+     text-align: center;
+ }
+
+ .contact h2 {
+     font-size: 28px;
+     margin-bottom: 10px;
+ }
+
+ form {
+     max-width: 400px;
+     margin: 30px auto;
+     display: flex;
+     flex-direction: column;
+     gap: 15px;
+ }
+
+ input,
+ textarea {
+     padding: 10px;
+     border: none;
+     border-radius: 5px;
+ }
+
+ textarea {
+     height: 100px;
+ }
+
+ .subscribe-row {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+ }
+
+ .subscribe-row label {
+     font-size: 14px;
+ }
+
+ .subscribe-row button {
+     background: transparent;
+     border: 2px solid rgb(200, 233, 111);
+     color: rgb(69, 224, 76);
+     padding: 8px 25px;
+     cursor: pointer;
+     font-size: 15px;
+     transition: 0.3s;
+ }
+
+ .subscribe-row button:hover {
+     background: rgb(190, 89, 89);
+     color: #b84747;
+ }
+
+ 
+ footer {
+     text-align: center;
+     background: #f16666;
+     padding: 15px 0;
+     color: #d15959;
+ }
